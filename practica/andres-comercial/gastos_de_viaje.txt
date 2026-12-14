@@ -1,0 +1,8 @@
+LO QUE ME GASTO CUANDO SALGO DE RUTA (para hacer cuentas)
+
+- Gasóleo: lo que gasta el coche (está en rutas_habituales.xlsx) al precio del día.
+- Peajes: ninguno, por la AP-7 ya no se paga (si algún día voy por otra, lo apunto).
+- Comida: unos 15 € si como fuera (casi siempre, salvo en Valencia ciudad).
+- Hotel: si duermo fuera, entre 55 y 75 €, depende de la ciudad.
+- Aparcamiento: en Alicante y Murcia suelo pagar unos 6 € al día; en el resto, nada.
+- A los clientes nuevos les dejo una caja de muestras: 8 € cada una.
