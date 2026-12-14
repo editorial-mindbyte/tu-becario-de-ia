@@ -1,0 +1,50 @@
+# Qué debería detectar la limpieza
+
+- Manuel Mora Hernández: nombre en mayúsculas
+- José Gómez Molina: nombre en minúsculas
+- Antonio Esteve Prieto: escrito «apellidos, nombre»
+- Javier Aparicio Vázquez: teléfono con guiones
+- Lucía Navarro Sánchez: dominio del correo mal escrito
+- Silvia Álvarez Puig: nombre en mayúsculas
+- Paula Hernández López: nombre en minúsculas
+- Paula Hernández López: teléfono con 8 cifras (no se puede arreglar: preguntar)
+- Teresa Ruiz Álvarez: escrito «apellidos, nombre»
+- Teresa Ruiz Álvarez: teléfono con guiones
+- Amparo Domínguez Ruiz: fila duplicada
+- Ramón Esteve García: correo sin @ (no se puede arreglar: preguntar)
+- Sergio Soler García: dominio del correo mal escrito
+- María Peris Muñoz: teléfono con guiones
+- Concepción Pérez Bosch: nombre en mayúsculas
+- Carmen Moreno Blanco: nombre en minúsculas
+- Enrique Navarro Aparicio: escrito «apellidos, nombre»
+- Sergio Pérez Torres: teléfono con 8 cifras (no se puede arreglar: preguntar)
+- Elena Navarro Martínez: dominio del correo mal escrito
+- Jorge Montoro Peris: teléfono con guiones
+- José Ruiz Domínguez: fila duplicada
+- Ramón Torres Puig: nombre en mayúsculas
+- Ramón Torres Puig: correo sin @ (no se puede arreglar: preguntar)
+- Isabel Sánchez Soler: nombre en minúsculas
+- Sonia Castillo Díaz: escrito «apellidos, nombre»
+- Sonia Castillo Díaz: dominio del correo mal escrito
+- Farmacia Ruzafa, C.B.: teléfono con 8 cifras (no se puede arreglar: preguntar)
+- Carmen Vázquez Muñoz: teléfono con guiones
+- Teresa Jiménez Moreno: nombre en mayúsculas
+- Teresa Jiménez Moreno: dominio del correo mal escrito
+- Teresa Jiménez Moreno: fila duplicada
+- Vicente Castillo Bosch: nombre en minúsculas
+- Isabel Pérez Hernández: escrito «apellidos, nombre»
+- Vicente Martín Moreno: teléfono con guiones
+- Isabel Ruiz Soler: correo sin @ (no se puede arreglar: preguntar)
+- José Mora Puig: teléfono con 8 cifras (no se puede arreglar: preguntar)
+- Carmen Puig Navarro: dominio del correo mal escrito
+- Dolores Ferrer Gómez: nombre en mayúsculas
+- Dolores Ferrer Gómez: teléfono con guiones
+- José García Díaz: nombre en minúsculas
+- Sergio Hernández Sánchez: escrito «apellidos, nombre»
+- Salvador Ruiz Blanco: fila duplicada
+- Juan Marín Soler: teléfono con guiones
+- Juan Marín Soler: dominio del correo mal escrito
+- José Molina Castillo: nombre en mayúsculas
+- Ramón Prieto Esteve: nombre en minúsculas
+- Ramón Prieto Esteve: correo sin @ (no se puede arreglar: preguntar)
+- Concepción Romero Marín: escrito «apellidos, nombre»
