@@ -1,0 +1,45 @@
+﻿fecha;ref;descripcion;cantidad;precio_unitario;importe;canal
+01/09/2026;CUE-01;Cuenco de cereales;2;16,00;32,00;tienda
+02/09/2026;MAC-01;Maceta con plato;1;26,00;26,00;web
+03/09/2026;MAC-01;Maceta con plato;3;26,00;78,00;tienda
+03/09/2026;PLA-02;Plato de postre;6;18,00;108,00;tienda
+04/09/2026;FUE-01;Fuente ovalada para horno;1;45,00;45,00;tienda
+06/09/2026;CUE-01;Cuenco de cereales;1;16,00;16,00;web
+06/09/2026;JAR-01;Jarra de agua;1;38,00;38,00;tienda
+06/09/2026;PLA-01;Plato llano;1;24,00;24,00;web
+07/09/2026;CUE-02;Cuenco de ramen;1;28,00;28,00;tienda
+07/09/2026;CUE-02;Cuenco de ramen;2;28,00;56,00;tienda
+07/09/2026;JAR-01;Jarra de agua;1;38,00;38,00;web
+07/09/2026;SET-02;Vajilla para 2 (6 piezas);1;110,00;110,00;tienda
+08/09/2026;CUE-02;Cuenco de ramen;2;28,00;56,00;web
+09/09/2026;AZU-01;Azulejo pintado a mano «Manises»;1;12,00;12,00;tienda
+09/09/2026;JAR-02;Jarrón alto de reflejo dorado;1;65,00;65,00;web
+09/09/2026;SET-01;Juego de 4 tazas de café;1;52,00;52,00;tienda
+09/09/2026;TAZ-01;Taza de desayuno esmalte azul;2;18,00;36,00;web
+09/09/2026;TAZ-03;Taza mug reflejo metálico;1;22,00;22,00;tienda
+10/09/2026;MAC-01;Maceta con plato;1;26,00;26,00;tienda
+10/09/2026;TAZ-01;Taza de desayuno esmalte azul;1;18,00;18,00;tienda
+11/09/2026;TAZ-03;Taza mug reflejo metálico;3;22,00;66,00;tienda
+12/09/2026;JAR-01;Jarra de agua;1;38,00;38,00;web
+12/09/2026;MAC-01;Maceta con plato;2;26,00;52,00;web
+13/09/2026;SET-02;Vajilla para 2 (6 piezas);1;110,00;110,00;web
+16/09/2026;SET-01;Juego de 4 tazas de café;1;52,00;52,00;web
+16/09/2026;TAZ-01;Taza de desayuno esmalte azul;4;18,00;72,00;tienda
+21/09/2026;AZU-01;Azulejo pintado a mano «Manises»;1;12,00;12,00;web
+21/09/2026;PLA-01;Plato llano;1;24,00;24,00;tienda
+22/09/2026;MAC-01;Maceta con plato;1;26,00;26,00;tienda
+23/09/2026;AZU-02;Placa de número de casa;4;19,00;76,00;tienda
+24/09/2026;CUE-02;Cuenco de ramen;1;28,00;28,00;web
+25/09/2026;AZU-02;Placa de número de casa;1;19,00;19,00;web
+25/09/2026;TAZ-01;Taza de desayuno esmalte azul;1;18,00;18,00;web
+26/09/2026;AZU-02;Placa de número de casa;4;19,00;76,00;tienda
+26/09/2026;MAC-01;Maceta con plato;1;26,00;26,00;tienda
+27/09/2026;AZU-02;Placa de número de casa;6;19,00;114,00;web
+27/09/2026;JAR-01;Jarra de agua;1;38,00;38,00;web
+27/09/2026;SET-01;Juego de 4 tazas de café;1;52,00;52,00;tienda
+27/09/2026;TAL-01;Taller de torno (2 horas);2;45,00;90,00;tienda
+28/09/2026;PLA-01;Plato llano;4;24,00;96,00;web
+29/09/2026;JAR-01;Jarra de agua;2;38,00;76,00;web
+29/09/2026;JAR-02;Jarrón alto de reflejo dorado;1;65,00;65,00;tienda
+30/09/2026;JAR-01;Jarra de agua;4;38,00;152,00;web
+30/09/2026;TAZ-02;Taza de café con plato;3;15,00;45,00;tienda
