@@ -1,0 +1,114 @@
+# Qué debería encontrar la limpieza del listado de socios
+
+- 196 socios reales (de ellos 12 de baja); 207 filas en el Excel.
+- Fechas de nacimiento mezcladas: fecha de Excel, «dd-mm-aaaa» y «dd/mm/aa» (ojo con el año de dos cifras).
+
+- Socio 1: nombre en mayúsculas
+- Socio 2: apellidos en minúsculas
+- Socio 4: correo con @@
+- Socio 5: dos teléfonos en la misma celda
+- Socio 6: correo terminado en .con
+- Socio 7: correo en mayúsculas y con espacios
+- Socio 8: categoría mal escrita
+- Socio 10: nombre en mayúsculas
+- Socio 13: apellidos en minúsculas
+- Socio 17: correo con @@
+- Socio 19: nombre en mayúsculas
+- Socio 23: correo terminado en .con
+- Socio 24: apellidos en minúsculas
+- Socio 26: correo en mayúsculas y con espacios
+- Socio 28: nombre en mayúsculas
+- Socio 28: dos teléfonos en la misma celda
+- Socio 30: correo con @@
+- Socio 35: apellidos en minúsculas
+- Socio 37: nombre en mayúsculas
+- Socio 39: categoría mal escrita
+- Socio 40: correo terminado en .con
+- Socio 43: correo con @@
+- Socio 45: correo en mayúsculas y con espacios
+- Socio 46: nombre en mayúsculas
+- Socio 51: dos teléfonos en la misma celda
+- Socio 55: nombre en mayúsculas
+- Socio 56: correo con @@
+- Socio 57: apellidos en minúsculas
+- Socio 57: correo terminado en .con
+- Socio 64: nombre en mayúsculas
+- Socio 64: correo en mayúsculas y con espacios
+- Socio 68: apellidos en minúsculas
+- Socio 69: correo con @@
+- Socio 70: categoría mal escrita
+- Socio 73: nombre en mayúsculas
+- Socio 74: dos teléfonos en la misma celda
+- Socio 74: correo terminado en .con
+- Socio 79: apellidos en minúsculas
+- Socio 82: nombre en mayúsculas
+- Socio 82: correo con @@
+- Socio 83: correo en mayúsculas y con espacios
+- Socio 90: apellidos en minúsculas
+- Socio 91: nombre en mayúsculas
+- Socio 91: correo terminado en .con
+- Socio 95: correo con @@
+- Socio 97: dos teléfonos en la misma celda
+- Socio 100: nombre en mayúsculas
+- Socio 101: apellidos en minúsculas
+- Socio 101: categoría mal escrita
+- Socio 102: correo en mayúsculas y con espacios
+- Socio 108: correo con @@
+- Socio 109: nombre en mayúsculas
+- Socio 112: apellidos en minúsculas
+- Socio 118: nombre en mayúsculas
+- Socio 121: correo con @@
+- Socio 123: apellidos en minúsculas
+- Socio 125: correo terminado en .con
+- Socio 127: nombre en mayúsculas
+- Socio 132: categoría mal escrita
+- Socio 134: apellidos en minúsculas
+- Socio 134: correo con @@
+- Socio 136: nombre en mayúsculas
+- Socio 140: correo en mayúsculas y con espacios
+- Socio 142: correo terminado en .con
+- Socio 145: nombre en mayúsculas
+- Socio 147: correo con @@
+- Socio 154: nombre en mayúsculas
+- Socio 156: apellidos en minúsculas
+- Socio 159: correo terminado en .con
+- Socio 160: correo con @@
+- Socio 163: nombre en mayúsculas
+- Socio 163: categoría mal escrita
+- Socio 166: dos teléfonos en la misma celda
+- Socio 167: apellidos en minúsculas
+- Socio 172: nombre en mayúsculas
+- Socio 173: correo con @@
+- Socio 176: correo terminado en .con
+- Socio 178: apellidos en minúsculas
+- Socio 178: correo en mayúsculas y con espacios
+- Socio 181: nombre en mayúsculas
+- Socio 186: correo con @@
+- Socio 189: apellidos en minúsculas
+- Socio 189: dos teléfonos en la misma celda
+- Socio 190: nombre en mayúsculas
+- Socio 193: correo terminado en .con
+- Socio 194: categoría mal escrita
+- Socio 197 = socio 144 (Begoña Muñoz Gómez): DUPLICADO, mismo teléfono y correo
+- Socio 198 = socio 64 (Laura Pérez Soler): DUPLICADO, mismo teléfono y correo
+- Socio 199 = socio 37 (Andrés Gómez Peña): DUPLICADO, mismo teléfono y correo
+- Socio 200 = socio 141 (Sara Benavent Belenguer): DUPLICADO, mismo teléfono y correo
+- Socio 201 = socio 80 (Toni Hernández Chulià): DUPLICADO, mismo teléfono y correo
+- Socio 202 = socio 42 (Jorge Muñoz Martínez): DUPLICADO, mismo teléfono y correo
+- Socio 203 = socio 106 (Marta Llopis Navarro): DUPLICADO, mismo teléfono y correo
+- Socio 204 = socio 26 (Sara Alemany Llopis): DUPLICADO, mismo teléfono y correo
+- Socio 205 = socio 16 (Ainhoa Gómez Chulià): DUPLICADO, mismo teléfono y correo
+- Socio 67: fila repetida exactamente igual
+- Socio 78: fila repetida exactamente igual
+
+## Socios activos que no han pagado la cuota de 2026
+
+- Sara Roig Martínez (socio 9)
+- Mario Ibáñez Gascó (socio 17)
+- Andrés Hernández Mompó (socio 18)
+- Alba López Hernández (socio 45)
+- Marta Sánchez Soler (socio 46)
+- Carla Navarro Chulià (socio 63)
+- Nerea Mompó Sánchez (socio 86)
+- Alba Alemany Mompó (socio 169)
+- Hugo Andrés García (socio 195)
