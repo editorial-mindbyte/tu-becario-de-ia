@@ -1,0 +1,38 @@
+From: Rosa Vives <barlaplaza@correo.example>
+To: andres.llorente@cafessierramariola.example
+Subject: pedido semana
+Date: Wed, 18 Nov 2026 10:19:00 +0100
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============8067549818252213554=="
+
+--===============8067549818252213554==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Buenos días Andrés:
+
+Te paso el pedido:
+- 1 caja de 1.000 Azúcar en sobres
+- 3 caja de 500 Sacarina en sobres
+- 5 kg Café en grano Natural 100 % arábica
+- 3 caja de 100 Infusiones surtidas
+
+
+
+Un saludo,
+Rosa Vives
+Bar La Plaza · Jávea
+
+--===============8067549818252213554==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Buenos d=C3=ADas Andr=C3=A9s:</p><p></p><p>Te paso el pedido:<=
+/p><p>- 1 caja de 1.000 Az=C3=BAcar en sobres</p><p>- 3 caja de 500 Sacarina =
+en sobres</p><p>- 5 kg Caf=C3=A9 en grano Natural 100 % ar=C3=A1bica</p><p>- =
+3 caja de 100 Infusiones surtidas</p><p></p><p></p><p></p><p>Un saludo,</p><p=
+>Rosa Vives</p><p>Bar La Plaza =C2=B7 J=C3=A1vea</p></body></html>
+
+--===============8067549818252213554==--

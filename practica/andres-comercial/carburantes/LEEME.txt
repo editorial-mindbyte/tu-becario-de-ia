@@ -1,0 +1,9 @@
+Precios de carburantes REALES de todas las gasolineras de la Comunidad Valenciana.
+
+Fuente: Ministerio para la Transición Ecológica y el Reto Demográfico (Geoportal de gasolineras),
+servicio REST de precios de carburantes, filtro por comunidad autónoma (10 = Comunidad Valenciana).
+https://energia.serviciosmin.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/FiltroCCAA/10
+
+Descargado el 14/12/2026 20:14:42 (1325 gasolineras). Los precios están en euros por litro,
+con coma decimal y como texto ("1,645"). Cambian cada día: en la clase pedimos a Claude que descargue
+los de hoy; este archivo es por si no tienes conexión o el servicio no responde.

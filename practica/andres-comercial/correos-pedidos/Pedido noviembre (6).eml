@@ -1,0 +1,37 @@
+From: Inma Sanchis <cafebaralameda@correo.example>
+To: andres.llorente@cafessierramariola.example
+Subject: Pedido noviembre
+Date: Sun, 15 Nov 2026 11:49:00 +0100
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============7847711776607018655=="
+
+--===============7847711776607018655==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Andrés,
+
+Te paso el pedido:
+- 2 caja de 1.000 Azúcar en sobres
+- 3 caja de 6 l Leche de avena barista
+- 10 kg Café en grano Natural 100 % arábica
+
+Para la semana que viene.
+
+Saludos
+Inma Sanchis
+Café Bar Alameda · Onteniente
+
+--===============7847711776607018655==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Andr=C3=A9s,</p><p></p><p>Te paso el pedido:</p><p>- 2 caja de=
+ 1.000 Az=C3=BAcar en sobres</p><p>- 3 caja de 6 l Leche de avena barista</p>=
+<p>- 10 kg Caf=C3=A9 en grano Natural 100 % ar=C3=A1bica</p><p></p><p>Para la=
+ semana que viene.</p><p></p><p>Saludos</p><p>Inma Sanchis</p><p>Caf=C3=A9 Ba=
+r Alameda =C2=B7 Onteniente</p></body></html>
+
+--===============7847711776607018655==--

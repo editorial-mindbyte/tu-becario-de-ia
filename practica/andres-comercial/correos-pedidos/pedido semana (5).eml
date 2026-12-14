@@ -1,0 +1,34 @@
+From: Mercedes Alonso <cafeterialosarcos@correo.example>
+To: andres.llorente@cafessierramariola.example
+Subject: pedido semana
+Date: Thu, 12 Nov 2026 07:26:00 +0100
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============4964147175640086482=="
+
+--===============4964147175640086482==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Andrés,
+
+Te paso el pedido:
+- 2 kg Café en grano Mezcla Bar
+
+Urgente, que nos quedamos sin café!
+
+Gracias, como siempre.
+Mercedes Alonso
+Cafetería Los Arcos · Gandía
+
+--===============4964147175640086482==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Andr=C3=A9s,</p><p></p><p>Te paso el pedido:</p><p>- 2 kg Caf=
+=C3=A9 en grano Mezcla Bar</p><p></p><p>Urgente, que nos quedamos sin caf=C3=
+=A9!</p><p></p><p>Gracias, como siempre.</p><p>Mercedes Alonso</p><p>Cafeter=
+=C3=ADa Los Arcos =C2=B7 Gand=C3=ADa</p></body></html>
+
+--===============4964147175640086482==--

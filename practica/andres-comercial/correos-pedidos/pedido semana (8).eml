@@ -1,0 +1,37 @@
+From: Pilar Romero <barlosllanos@correo.example>
+To: andres.llorente@cafessierramariola.example
+Subject: pedido semana
+Date: Sat, 21 Nov 2026 20:33:00 +0100
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============0617859266468913376=="
+
+--===============0617859266468913376==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Andrés,
+
+Te paso el pedido:
+2 x sacarina en sobres
+2 x infusiones surtidas
+- 2 kg Café en grano Natural 100 % arábica
+
+Si puede ser antes del viernes, mejor.
+
+Gracias, como siempre.
+Pilar Romero
+Bar Los Llanos · Albacete
+
+--===============0617859266468913376==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Andr=C3=A9s,</p><p></p><p>Te paso el pedido:</p><p>2 x sacarin=
+a en sobres</p><p>2 x infusiones surtidas</p><p>- 2 kg Caf=C3=A9 en grano Nat=
+ural 100 % ar=C3=A1bica</p><p></p><p>Si puede ser antes del viernes, mejor.</=
+p><p></p><p>Gracias, como siempre.</p><p>Pilar Romero</p><p>Bar Los Llanos =
+=C2=B7 Albacete</p></body></html>
+
+--===============0617859266468913376==--

@@ -1,0 +1,41 @@
+﻿archivo;fecha;cliente;poblacion;tipo;que pide;importe sin IVA
+Para el próximo reparto.eml;03/11/2026 07:04;Cafetería Glorieta;Alcoy;pedido;"1 caja de 1.000 Azúcar en sobres; 3 caja de 100 Infusiones surtidas";37,70
+pedido semana.eml;03/11/2026 15:38;Cafetería Puerta del Sol;Castellón;pedido;2 caja de 1.000 Azúcar en sobres;25,00
+Pedido Bar Estación.eml;04/11/2026 09:38;Bar Estación;Játiva;pedido;"5 kg Café descafeinado en grano; 3 caja de 1.000 Azúcar en sobres";126,50
+Pedido Cafetería Ruzafa.eml;04/11/2026 22:38;Cafetería Ruzafa;Valencia;pedido;"6 kg Café en grano Natural 100 % arábica; 2 caja de 1.000 Azúcar en sobres; 5 kg Café en grano Mezcla Bar; 2 caja de 6 l Leche de avena barista";242,90
+Pedido noviembre.eml;05/11/2026 11:30;Bar Benimaclet;Valencia;pedido;3 kg Café descafeinado en grano;53,40
+pedido semana (2).eml;05/11/2026 18:17;Hotel Costa Blanca;Benidorm;pedido;"10 kg Café en grano Natural 100 % arábica; 3 caja de 6 l Leche de avena barista; 2 caja de 100 Infusiones surtidas";251,40
+Para el próximo reparto (2).eml;06/11/2026 08:23;Cafetería Central;Alicante;pedido;"2 caja de 6 l Leche de avena barista; 1 bote de 1 kg Chocolate a la taza";36,20
+Duda factura.eml;07/11/2026 09:29;Restaurante El Puerto;Denia;no es pedido;;
+Pedido.eml;07/11/2026 20:55;Restaurante Huerto del Cura;Elche;pedido;"2 caja de 500 Sacarina en sobres; 2 kg Café descafeinado en grano; 3 caja de 100 Infusiones surtidas";80,00
+Pedido noviembre (2).eml;08/11/2026 07:40;Bar Sagunto Centro;Sagunto;pedido;"2 caja de 1.000 Azúcar en sobres; 1 kg Café descafeinado en grano; 2 kg Café en grano Natural 100 % arábica; 1 caja de 6 l Leche de avena barista";95,00
+pedido semana (3).eml;08/11/2026 16:12;Bar Avenida;Alcoy;pedido;"6 kg Café en grano Mezcla Bar; 2 caja de 6 l Leche de avena barista; 2 caja de 100 Infusiones surtidas; 3 kg Café en grano Natural 100 % arábica";191,10
+Pedido (2).eml;08/11/2026 21:18;Restaurante La Bodega;Utiel;pedido;"2 caja de 1.000 Azúcar en sobres; 1 caja de 6 l Leche de avena barista; 5 kg Café en grano Natural 100 % arábica; 3 caja de 100 Infusiones surtidas";160,90
+lo de siempre.eml;09/11/2026 11:44;Bar Casa Paco;Gandía;pedido (pregunta qué es «lo de siempre»);;
+Para el próximo reparto (3).eml;10/11/2026 07:35;Bar Los Pinos;Requena;pedido;"3 caja de 6 l Leche de avena barista; 2 kg Café descafeinado en grano; 3 kg Café en grano Mezcla Bar; 2 bote de 1 kg Chocolate a la taza";139,50
+Pedido noviembre (3).eml;10/11/2026 13:41;Café del Mar Oliva;Oliva;pedido;1 kg Café en grano Mezcla Bar;14,90
+RV pedido semana.eml;11/11/2026 08:52;Restaurante La Huerta;Murcia;pedido;3 caja de 100 Infusiones surtidas;25,20
+pedido semana (4).eml;11/11/2026 14:47;Cafetería El Molí;Villarreal;pedido;"3 caja de 1.000 Azúcar en sobres; 3 kg Café en grano Natural 100 % arábica; 3 caja de 500 Sacarina en sobres";124,80
+pedido semana (5).eml;12/11/2026 07:26;Cafetería Los Arcos;Gandía;pedido;2 kg Café en grano Mezcla Bar;29,80
+Pedido noviembre (4).eml;13/11/2026 08:29;Bar El Mercado;Alicante;pedido;"3 kg Café en grano Mezcla Bar; 3 bote de 1 kg Chocolate a la taza; 2 caja de 6 l Leche de avena barista; 3 kg Café en grano Natural 100 % arábica";159,00
+Navidad.eml;13/11/2026 18:11;Bar El Faro;Cullera;no es pedido;;
+pedido semana (6).eml;14/11/2026 07:21;Bar Los Llanos;Albacete;pedido;"1 caja de 6 l Leche de avena barista; 2 kg Café en grano Mezcla Bar; 1 bote de 1 kg Chocolate a la taza";52,80
+Pedido noviembre (5).eml;14/11/2026 19:11;Horno Café Santa Lucía;Elche;pedido;"3 kg Café en grano Natural 100 % arábica; 3 kg Café descafeinado en grano; 10 kg Café en grano Mezcla Bar; 1 caja de 6 l Leche de avena barista";274,10
+Pedido noviembre (6).eml;15/11/2026 11:49;Café Bar Alameda;Onteniente;pedido;"2 caja de 1.000 Azúcar en sobres; 3 caja de 6 l Leche de avena barista; 10 kg Café en grano Natural 100 % arábica";259,60
+RE Pedido Cafetería Ruzafa.eml;16/11/2026 10:42;Cafetería Ruzafa;Valencia;anulación;anula el pedido del 04/11 22:38 (Pedido Cafetería Ruzafa.eml);
+Pedido (3).eml;16/11/2026 17:19;Cafetería Trapería;Murcia;pedido;"1 kg Café en grano Natural 100 % arábica; 1 caja de 1.000 Azúcar en sobres";32,00
+Pedido (4).eml;17/11/2026 08:20;Bar Rialto;Castellón;pedido;2 caja de 1.000 Azúcar en sobres;25,00
+Para el próximo reparto (4).eml;17/11/2026 20:17;Bar Benimaclet;Valencia;pedido;"2 bote de 1 kg Chocolate a la taza; 2 caja de 6 l Leche de avena barista; 3 caja de 1.000 Azúcar en sobres";83,50
+pedido semana (7).eml;18/11/2026 10:19;Bar La Plaza;Jávea;pedido;"1 caja de 1.000 Azúcar en sobres; 3 caja de 500 Sacarina en sobres; 5 kg Café en grano Natural 100 % arábica; 3 caja de 100 Infusiones surtidas";164,00
+Pedido (5).eml;19/11/2026 09:09;Cafetería Central;Alicante;pedido;"1 caja de 1.000 Azúcar en sobres; 2 kg Café en grano Natural 100 % arábica; 6 kg Café en grano Mezcla Bar";140,90
+lo de siempre (2).eml;20/11/2026 07:30;Restaurante Huerto del Cura;Elche;pedido (pregunta qué es «lo de siempre»);;
+Pedido Bar Rialto.eml;20/11/2026 17:35;Bar Rialto;Castellón;pedido;6 kg Café en grano Mezcla Bar;89,40
+RE Para el próximo reparto.eml;21/11/2026 07:08;Cafetería Glorieta;Alcoy;cambio;añade 8 kg Mezcla Bar al pedido del 03/11 07:04 (Para el próximo reparto.eml);
+pedido semana (8).eml;21/11/2026 20:33;Bar Los Llanos;Albacete;pedido;"2 caja de 500 Sacarina en sobres; 2 caja de 100 Infusiones surtidas; 2 kg Café en grano Natural 100 % arábica";75,00
+Para el próximo reparto (5).eml;22/11/2026 07:01;Bar Casa Paco;Gandía;pedido;"2 caja de 1.000 Azúcar en sobres; 2 caja de 500 Sacarina en sobres; 1 caja de 6 l Leche de avena barista";57,40
+Pedido (6).eml;22/11/2026 21:31;Restaurante El Puerto;Denia;pedido;"10 kg Café descafeinado en grano; 3 caja de 6 l Leche de avena barista; 1 bote de 1 kg Chocolate a la taza; 6 kg Café en grano Natural 100 % arábica";344,40
+Pedido noviembre (7).eml;23/11/2026 11:56;Bar El Faro;Cullera;pedido;"2 caja de 6 l Leche de avena barista; 3 caja de 1.000 Azúcar en sobres";63,90
+Pedido Cafetería Puerta del Sol.eml;23/11/2026 17:30;Cafetería Puerta del Sol;Castellón;pedido;"3 caja de 6 l Leche de avena barista; 2 kg Café en grano Natural 100 % arábica; 1 caja de 1.000 Azúcar en sobres";91,10
+pedido semana (9).eml;24/11/2026 10:41;Cafetería El Molí;Villarreal;pedido;2 caja de 1.000 Azúcar en sobres;25,00
+Para el próximo reparto (6).eml;24/11/2026 15:43;Cafetería Ruzafa;Valencia;pedido;"2 caja de 500 Sacarina en sobres; 6 kg Café descafeinado en grano; 3 caja de 1.000 Azúcar en sobres";163,50
+Para el próximo reparto (7).eml;25/11/2026 08:04;Bar Los Pinos;Requena;pedido;"3 caja de 100 Infusiones surtidas; 5 kg Café descafeinado en grano; 3 caja de 1.000 Azúcar en sobres";151,70

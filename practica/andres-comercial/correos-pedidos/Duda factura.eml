@@ -1,0 +1,32 @@
+From: Toni Sendra <restauranteelpuert@correo.example>
+To: andres.llorente@cafessierramariola.example
+Subject: Duda factura
+Date: Sat, 07 Nov 2026 09:29:00 +0100
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============8737637734461241897=="
+
+--===============8737637734461241897==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hola Andr=C3=A9s,
+
+En la factura de octubre nos hab=C3=A9is cobrado los portes y pasamos de 120 =
+=E2=82=AC. =C2=BFLo puedes mirar?
+
+Gracias,
+Toni Sendra
+Restaurante El Puerto
+
+--===============8737637734461241897==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Hola Andr=C3=A9s,</p><p></p><p>En la factura de octubre nos ha=
+b=C3=A9is cobrado los portes y pasamos de 120 =E2=82=AC. =C2=BFLo puedes mira=
+r?</p><p></p><p>Gracias,</p><p>Toni Sendra</p><p>Restaurante El Puerto</p></b=
+ody></html>
+
+--===============8737637734461241897==--

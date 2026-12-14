@@ -1,0 +1,35 @@
+From: Manolo Tortosa <=?utf-8?q?barestaci=C3=B3n?=@correo.example>
+To: andres.llorente@cafessierramariola.example
+Subject: Pedido Bar =?utf-8?q?Estaci=C3=B3n?=
+Date: Wed, 04 Nov 2026 09:38:00 +0100
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============3150762961860468655=="
+
+--===============3150762961860468655==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Buenos días Andrés:
+
+Te paso el pedido:
+- 5 kg Café descafeinado en grano
+- 3 caja de 1.000 Azúcar en sobres
+
+
+
+Saludos
+Manolo Tortosa
+Bar Estación · Játiva
+
+--===============3150762961860468655==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Buenos d=C3=ADas Andr=C3=A9s:</p><p></p><p>Te paso el pedido:<=
+/p><p>- 5 kg Caf=C3=A9 descafeinado en grano</p><p>- 3 caja de 1.000 Az=C3=BA=
+car en sobres</p><p></p><p></p><p></p><p>Saludos</p><p>Manolo Tortosa</p><p>B=
+ar Estaci=C3=B3n =C2=B7 J=C3=A1tiva</p></body></html>
+
+--===============3150762961860468655==--

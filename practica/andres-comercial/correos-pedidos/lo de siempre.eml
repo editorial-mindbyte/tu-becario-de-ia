@@ -1,0 +1,27 @@
+From: Paco Ribes <barcasapaco@correo.example>
+To: andres.llorente@cafessierramariola.example
+Subject: lo de siempre
+Date: Mon, 09 Nov 2026 11:44:00 +0100
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============4948881478844717987=="
+
+--===============4948881478844717987==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Hola, mándame lo de siempre pero el doble de café en grano.
+Paco Ribes
+
+Enviado desde mi móvil
+
+--===============4948881478844717987==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Hola, m=C3=A1ndame lo de siempre pero el doble de caf=C3=A9 en=
+ grano.</p><p>Paco Ribes</p><p></p><p>Enviado desde mi m=C3=B3vil</p></body><=
+/html>
+
+--===============4948881478844717987==--
