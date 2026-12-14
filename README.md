@@ -1,7 +1,8 @@
 # Tu becario de IA
 
 Material del curso **«Tu becario de IA: Claude Code sin saber programar»**: los archivos de práctica de
-*Cerámica Albaida* (un taller ficticio de Manises), las fichas de encargo de cada clase, plantillas y skills listas
+seis casos reales (un taller de cerámica, una administradora de fincas, un profesor, un comercial, una familia y un
+club de remo), las fichas de encargo de cada clase, plantillas y skills listas
 para instalar.
 
 > **Necesitas una suscripción de pago a Claude, como mínimo Claude Pro.** La versión gratuita no incluye Claude Code.
@@ -20,14 +21,14 @@ No hace falta saber programar, ni usar la terminal, ni VS Code.
 ## Contenido
 | Carpeta | Qué hay |
 |---|---|
-| `practica/` | Los archivos de Cerámica Albaida: facturas, fotos, ventas, clientes, pedidos y tarifa (todo inventado) |
+| `practica/` | Una carpeta por caso: `carmen-taller`, `nuria-fincas`, `luis-profe`, `andres-comercial`, `elena-casa` y `club-remo`. Las personas y sus datos son inventados; los datos públicos (carburantes, festivos) son reales |
 | `fichas/` | La plantilla de la ficha del becario y la ficha de cada clase |
 | `plantillas/` | Plantilla de `CLAUDE.md` (las normas de la casa) para tu propio trabajo |
 | `skills/` | Skills del curso: cierre de mes, limpiar clientes y factura nueva |
 
 ## Cómo usarlo
 1. Pulsa **Code → Download ZIP** y descomprímelo en tu carpeta **Documentos**.
-2. Abre la app de Claude, entra en la pestaña **Code** y elige la carpeta `practica/Albaida`.
+2. Abre la app de Claude, entra en la pestaña **Code** y elige la carpeta `practica` (o la del caso de la clase).
 3. Sigue la clase con la ficha de `fichas/` que le corresponde.
 
 Antes de cada ejercicio, haz una copia de la carpeta: es tu red de seguridad.
