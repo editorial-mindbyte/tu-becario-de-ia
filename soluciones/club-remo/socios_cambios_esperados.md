@@ -93,11 +93,11 @@
 - Socio 198 = socio 64 (Laura Pérez Soler): DUPLICADO, mismo teléfono y correo
 - Socio 199 = socio 37 (Andrés Gómez Peña): DUPLICADO, mismo teléfono y correo
 - Socio 200 = socio 141 (Sara Benavent Belenguer): DUPLICADO, mismo teléfono y correo
-- Socio 201 = socio 80 (Toni Hernández Chulià): DUPLICADO, mismo teléfono y correo
+- Socio 201 = socio 80 (Nacho Hernández Chuliá): DUPLICADO, mismo teléfono y correo
 - Socio 202 = socio 42 (Jorge Muñoz Martínez): DUPLICADO, mismo teléfono y correo
 - Socio 203 = socio 106 (Marta Llopis Navarro): DUPLICADO, mismo teléfono y correo
 - Socio 204 = socio 26 (Sara Alemany Llopis): DUPLICADO, mismo teléfono y correo
-- Socio 205 = socio 16 (Ainhoa Gómez Chulià): DUPLICADO, mismo teléfono y correo
+- Socio 205 = socio 16 (Ainhoa Gómez Chuliá): DUPLICADO, mismo teléfono y correo
 - Socio 67: fila repetida exactamente igual
 - Socio 78: fila repetida exactamente igual
 
@@ -108,7 +108,7 @@
 - Andrés Hernández Mompó (socio 18)
 - Alba López Hernández (socio 45)
 - Marta Sánchez Soler (socio 46)
-- Carla Navarro Chulià (socio 63)
+- Carla Navarro Chuliá (socio 63)
 - Nerea Mompó Sánchez (socio 86)
 - Alba Alemany Mompó (socio 169)
 - Hugo Andrés García (socio 195)

@@ -5,7 +5,7 @@ ESCUELA DE REMO 2027 - datos para el folleto (lo que me ha pasado el entrenador)
 - Empieza el 16 de enero de 2027, termina el 19 de junio
 - Precio: 35 €/mes, hermanos 30 €. Incluye seguro y chaleco. Primera clase de prueba gratis
 - Qué traer: ropa deportiva que se pueda mojar, zapatillas viejas, toalla, agua y crema solar
-- Entrenadores titulados (Toni y Marta), máximo 8 alumnos por entrenador
+- Entrenadores titulados (Nacho y Marta), máximo 8 alumnos por entrenador
 - Inscripción: secretaria@clubremoturia.example o en el hangar 3 de la Marina los sábados por la mañana
 - Lo bonito: aprenden a remar en equipo, al aire libre, y al final del curso hacen una regata con las familias
 - Poner que se puede venir a ver una clase sin compromiso

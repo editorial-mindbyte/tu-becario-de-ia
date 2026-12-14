@@ -1,6 +1,6 @@
 # Tres notas comprobadas a mano
 
-## Marc Ortega Garrido (3ºA)
+## Diego Ortega Garrido (3ºA)
 - Notas: examen 1 = 8,0, examen 2 = 7,0, prácticas = 7,0, tareas = 7,75, recuperación = —
 - Cálculo: 30 % + 30 % + 25 % + 15 % → media 7,41 → final 7,41 → boletín **7**
 
