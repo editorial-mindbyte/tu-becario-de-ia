@@ -28,6 +28,7 @@ No hace falta saber programar, ni usar la terminal, ni VS Code.
 
 ## Cómo usarlo
 1. Pulsa **Code → Download ZIP** y descomprímelo en tu carpeta **Documentos**.
+   Las fotos del viaje de Elena (clases 7 y 23) pesan unos 200 MB y van aparte: descarga [fotos-viaje-asturias.zip](https://github.com/editorial-mindbyte/tu-becario-de-ia/releases/tag/fotos-elena-v1) y descomprímelo en `practica/elena-casa/fotos-viaje`.
 2. Abre la app de Claude, entra en la pestaña **Code** y elige la carpeta `practica` (o la del caso de la clase).
 3. Sigue la clase con la ficha de `fichas/` que le corresponde.
 

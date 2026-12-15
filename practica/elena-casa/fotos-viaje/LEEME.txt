@@ -1,6 +1,6 @@
-Las 300 fotos del viaje a Asturias (agosto de 2026) pesan unos 130 MB, así que van en un ZIP aparte:
+Las 300 fotos del viaje a Asturias (agosto de 2026) pesan unos 200 MB, así que van en un ZIP aparte:
 
-  https://github.com/editorial-mindbyte/tu-becario-de-ia/releases  →  fotos-viaje-asturias.zip
+  https://github.com/editorial-mindbyte/tu-becario-de-ia/releases/tag/fotos-elena-v1  →  fotos-viaje-asturias.zip
 
 Descomprímelo DENTRO de esta carpeta (fotos-viaje). Son fotos reales de Wikimedia Commons con licencia
 libre; los autores y licencias están en CREDITOS.md, dentro del ZIP. La fecha y la ubicación de cada foto
