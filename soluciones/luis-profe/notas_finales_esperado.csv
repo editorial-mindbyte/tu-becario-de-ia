@@ -1,5 +1,5 @@
 ﻿grupo;apellidos;nombre;media;recuperacion;final;boletin;como se calcula
-3ºA;Chen;Wei;5,42;;5,42;5;30 % + 30 % + 25 % + 15 %
+3ºA;Chen;Wei;5,43;;5,43;5;30 % + 30 % + 25 % + 15 %
 3ºA;Osei;Samuel;5,51;;5,51;6;30 % + 30 % + 25 % + 15 %
 3ºA;Ortega Garrido;Diego;7,41;;7,41;7;30 % + 30 % + 25 % + 15 %
 3ºA;Ibáñez López;Hugo;4,85;4,75;4,85;4;"30 % + 30 % + 25 % + 15 %; recupera con 4,75 (máximo 6); entre 4,5 y 4,99 se queda en 4"
@@ -11,12 +11,12 @@
 3ºA;Iglesias Molina;Mateo;3,94;6,25;6,0;6;"30 % + 30 % + 25 % + 15 %; recupera con 6,25 (máximo 6)"
 3ºA;Pérez Cortés;Sofía;7,3;;7,3;7;30 % + 30 % + 25 % + 15 %
 3ºA;Gil Torres;Martina;7,2;;7,2;7;30 % + 30 % + 25 % + 15 %
-3ºA;Torres Ortega;Javier;6,67;;6,67;7;30 % + 30 % + 25 % + 15 %
+3ºA;Torres Ortega;Javier;6,68;;6,68;7;30 % + 30 % + 25 % + 15 %
 3ºA;Sanz Martín;Rubén;4,16;NP;4,16;4;30 % + 30 % + 25 % + 15 %
 3ºA;Martín López;Claudia;6,0;;6,0;6;30 % + 30 % + 25 % + 15 %
 3ºA;Molina Molina;Adrián;6,85;;6,85;7;30 % + 30 % + 25 % + 15 %
-3ºA;Garrido Serrano;Adrián;6,17;;6,17;6;30 % + 30 % + 25 % + 15 %
-3ºA;Sanz Torres;Bruno;4,12;7,5;6,0;6;"30 % + 30 % + 25 % + 15 %; recupera con 7,5 (máximo 6)"
+3ºA;Garrido Serrano;Adrián;6,18;;6,18;6;30 % + 30 % + 25 % + 15 %
+3ºA;Sanz Torres;Bruno;4,13;7,5;6,0;6;"30 % + 30 % + 25 % + 15 %; recupera con 7,5 (máximo 6)"
 3ºA;García Torres;Nicolás;6,71;;6,71;7;30 % + 30 % + 25 % + 15 %
 3ºA;Lozano López;Marcos;5,33;;5,33;5;30 % + 30 % + 25 % + 15 %
 3ºA;Sanz Molina;Noa;2,35;2,25;2,35;2;"30 % + 30 % + 25 % + 15 %; recupera con 2,25 (máximo 6)"
@@ -33,12 +33,12 @@
 3ºB;Garrido Cortés;Julia;5,61;;5,61;6;30 % + 30 % + 25 % + 15 %
 3ºB;García Pérez;Claudia;9,56;;9,56;10;30 % + 30 % + 25 % + 15 %
 3ºB;Ferrer Vidal;Martina;4,7;4,75;4,75;4;"30 % + 30 % + 25 % + 15 %; recupera con 4,75 (máximo 6); entre 4,5 y 4,99 se queda en 4"
-3ºB;García Vidal;Irene;9,47;;9,47;9;30 % + 30 % + 25 % + 15 %
+3ºB;García Vidal;Irene;9,48;;9,48;9;30 % + 30 % + 25 % + 15 %
 3ºB;Lozano Vicente;Emma;8,99;;8,99;9;30 % + 30 % + 25 % + 15 %
 3ºB;Cortés Serrano;Bruno;4,7;5,25;5,25;5;"30 % + 30 % + 25 % + 15 %; recupera con 5,25 (máximo 6)"
 3ºB;Delgado Peris;Javier;9,68;;9,68;10;30 % + 30 % + 25 % + 15 %
 3ºB;Delgado Navarro;Álvaro;4,06;8,0;6,0;6;"30 % + 30 % + 25 % + 15 %; recupera con 8,0 (máximo 6)"
-3ºB;Molina López;Hugo;2,62;NP;2,62;3;30 % + 30 % + 25 % + 15 %
+3ºB;Molina López;Hugo;2,63;NP;2,63;3;30 % + 30 % + 25 % + 15 %
 3ºB;Soler López;Pablo;3,55;NP;3,55;4;30 % + 30 % + 25 % + 15 %
 3ºB;Delgado Ruiz;Andrea;5,95;;5,95;6;30 % + 30 % + 25 % + 15 %
 3ºB;Gil Medina;Martina;6,6;;6,6;7;30 % + 30 % + 25 % + 15 %
@@ -59,12 +59,12 @@
 3ºC;Iglesias Castro;Claudia;8,03;;8,03;8;30 % + 30 % + 25 % + 15 %
 3ºC;Cortés Lozano;Daniel;4,36;4,75;4,75;4;"30 % + 30 % + 25 % + 15 %; recupera con 4,75 (máximo 6); entre 4,5 y 4,99 se queda en 4"
 3ºC;Romero Soler;Bruno;6,45;;6,45;6;30 % + 30 % + 25 % + 15 %
-3ºC;Serrano Ruiz;Paula;5,77;;5,77;6;30 % + 30 % + 25 % + 15 %
-3ºC;Navarro Serrano;Adrián;9,57;;9,57;10;30 % + 30 % + 25 % + 15 %
+3ºC;Serrano Ruiz;Paula;5,78;;5,78;6;30 % + 30 % + 25 % + 15 %
+3ºC;Navarro Serrano;Adrián;9,58;;9,58;10;30 % + 30 % + 25 % + 15 %
 3ºC;Vicente Gómez;Andrea;4,45;7,25;6,0;6;"30 % + 30 % + 25 % + 15 %; recupera con 7,25 (máximo 6)"
 3ºC;Garrido Castro;Izan;4,96;6,75;6,0;6;"30 % + 30 % + 25 % + 15 %; recupera con 6,75 (máximo 6)"
 3ºC;Garrido Cervera;Andrea;5,81;;5,81;6;30 % + 30 % + 25 % + 15 %
-3ºC;Medina Ferrer;Paula;6,77;;6,77;7;30 % + 30 % + 25 % + 15 %
+3ºC;Medina Ferrer;Paula;6,78;;6,78;7;30 % + 30 % + 25 % + 15 %
 3ºC;García García;Sara;8,8;;8,8;9;30 % + 30 % + 25 % + 15 %
 3ºC;Martínez Sánchez;Rubén;6,48;;6,48;6;30 % + 30 % + 25 % + 15 %
 3ºC;Ortega López;Andrea;7,19;;7,19;7;30 % + 30 % + 25 % + 15 %
@@ -79,22 +79,22 @@
 3ºD;Ferrer Gómez;Julia;4,36;5,5;5,5;6;"30 % + 30 % + 25 % + 15 %; recupera con 5,5 (máximo 6)"
 3ºD;Torres Navarro;Diego;9,85;;9,85;10;30 % + 30 % + 25 % + 15 %
 3ºD;Gómez Lozano;Mateo;8,56;;8,56;9;30 % + 30 % + 25 % + 15 %
-3ºD;Serrano Ferrer;Lucía;5,72;;5,72;6;30 % + 30 % + 25 % + 15 %
+3ºD;Serrano Ferrer;Lucía;5,73;;5,73;6;30 % + 30 % + 25 % + 15 %
 3ºD;Martínez Martínez;Irene;7,76;;7,76;8;30 % + 30 % + 25 % + 15 %
 3ºD;Torres Sanz;Lucía;7,4;;7,4;7;30 % + 30 % + 25 % + 15 %
 3ºD;Pérez Cervera;Andrea;3,49;NP;3,49;3;30 % + 30 % + 25 % + 15 %
 3ºD;Ruiz Sánchez;Valeria;8,16;;8,16;8;30 % + 30 % + 25 % + 15 %
 3ºD;Cervera Garrido;Izan;6,81;;6,81;7;30 % + 30 % + 25 % + 15 %
 3ºD;Gil Torres;Lucía;6,03;;6,03;6;30 % + 30 % + 25 % + 15 %
-3ºD;Lozano Martínez;Carla;8,77;;8,77;9;30 % + 30 % + 25 % + 15 %
+3ºD;Lozano Martínez;Carla;8,78;;8,78;9;30 % + 30 % + 25 % + 15 %
 3ºD;García Gil;Marcos;7,9;;7,9;8;30 % + 30 % + 25 % + 15 %
 3ºD;Vicente Romero;Claudia;8,8;;8,8;9;30 % + 30 % + 25 % + 15 %
 3ºD;Torres Ortega;Sofía;5,39;;5,39;5;30 % + 30 % + 25 % + 15 %
 3ºD;Sánchez Navarro;Carla;8,65;;8,65;9;30 % + 30 % + 25 % + 15 %
-3ºD;Castro Medina;Javier;6,72;;6,72;7;30 % + 30 % + 25 % + 15 %
-3ºD;García Ferrer;Sara;3,67;NP;3,67;4;30 % + 30 % + 25 % + 15 %
-3ºD;Martín Iglesias;Iker;6,92;;6,92;7;30 % + 30 % + 25 % + 15 %
+3ºD;Castro Medina;Javier;6,73;;6,73;7;30 % + 30 % + 25 % + 15 %
+3ºD;García Ferrer;Sara;3,68;NP;3,68;4;30 % + 30 % + 25 % + 15 %
+3ºD;Martín Iglesias;Iker;6,93;;6,93;7;30 % + 30 % + 25 % + 15 %
 3ºD;Ferrer Ibáñez;Carla;6,69;;6,69;7;30 % + 30 % + 25 % + 15 %
 3ºD;Peris Iglesias;Claudia;5,16;;5,16;5;30 % + 30 % + 25 % + 15 %
-3ºD;Cortés Ruiz;Andrea;8,07;;8,07;8;30 % + 30 % + 25 % + 15 %
+3ºD;Cortés Ruiz;Andrea;8,08;;8,08;8;30 % + 30 % + 25 % + 15 %
 3ºD;Vidal Ruiz;Emma;5,14;;5,14;5;30 % + 30 % + 25 % + 15 %
