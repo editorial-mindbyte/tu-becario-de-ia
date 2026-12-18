@@ -17,3 +17,16 @@
 - **La fecha de la carta.** El modelo lleva «1 de marzo de 2026» y las notas no dicen qué día se envía.
 - **La dirección de los 3 que viven fuera.** El listado no la tiene: si la carta lleva «C/ Sueca 34», no les llega.
 - Las notas internas de Nuria («el que mejor sale», «las mando aparte») no se copian tal cual en la convocatoria.
+
+## Lo que preguntó Claude en el vídeo, y qué respondimos
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Qué fecha lleva la carta? | 8 de enero de 2027 (la ley pide al menos 6 días antes de una junta ordinaria: art. 16.3 de la LPH) |
+| ¿Hay vecinos con recibos pendientes? | No hay ninguno, y la carta lo dice |
+| «Por correo», ¿postal o electrónico? | Postal. Como faltan las direcciones, deja un hueco marcado en esas 3 cartas |
+| ¿Añado el presupuesto de 2027 al orden del día? | No, solo las cuentas de 2026, como en las notas |
+
+A ti puede preguntarte otras cosas, o en otro orden. La segunda es importante: la convocatoria debe llevar la relación
+de propietarios que no están al corriente de pago (art. 16.2 de la Ley de Propiedad Horizontal), y **el modelo de
+marzo no la trae**. Copiar un modelo también copia lo que le falta.
