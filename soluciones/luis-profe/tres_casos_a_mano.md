@@ -10,4 +10,4 @@
 
 ## Hugo Ibáñez López (3ºA)
 - Notas: examen 1 = 5,5, examen 2 = NP, prácticas = 8,75, tareas = 6,75, recuperación = 4,75
-- Cálculo: 30 % + 30 % + 25 % + 15 %; recupera con 4,75 (máximo 6); entre 4,5 y 4,99 se queda en 4 → media 4,85 → final 4,85 → boletín **4**
+- Cálculo: 30 % + 30 % + 25 % + 15 %; se presentó a la recuperación (4,75), pero se queda la media, que es más alta; entre 4,5 y 4,99 se queda en 4 → media 4,85 → final 4,85 → boletín **4**
