@@ -24,7 +24,7 @@ No hace falta saber programar, ni usar la terminal, ni VS Code.
 | `practica/` | Una carpeta por caso: `carmen-taller`, `nuria-fincas`, `luis-profe`, `andres-comercial`, `elena-casa` y `club-remo`. Las personas y sus datos son inventados; los datos públicos (carburantes, festivos) son reales |
 | `fichas/` | La plantilla de la ficha del becario y la ficha de cada clase |
 | `plantillas/` | Plantilla de `CLAUDE.md` (las normas de la casa) para tu propio trabajo |
-| `skills/` | Skills del curso: cierre de mes, limpiar clientes y factura nueva |
+| `skills/` | Skills del curso: cierre de mes y acta de junta |
 
 ## Cómo usarlo
 1. Pulsa **Code → Download ZIP** y descomprímelo en tu carpeta **Documentos**.
