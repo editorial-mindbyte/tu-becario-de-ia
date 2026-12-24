@@ -32,4 +32,6 @@ No hace falta saber programar, ni usar la terminal, ni VS Code.
 2. Abre la app de Claude, entra en la pestaña **Code** y elige la carpeta `practica` (o la del caso de la clase).
 3. Sigue la clase con la ficha de `fichas/` que le corresponde.
 
+La ley de `nuria-fincas/ley` es el texto consolidado del [BOE](https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906), descargado el 24 de diciembre de 2026. Es informativo y puede cambiar: para un acta de verdad, descarga la versión del día.
+
 Antes de cada ejercicio, haz una copia de la carpeta: es tu red de seguridad.
