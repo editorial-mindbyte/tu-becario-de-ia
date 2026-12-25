@@ -20,6 +20,9 @@
 - Si un correo no deja claro quién es (dos alumnos con el mismo nombre, un grupo que no existe), se apunta en
   «Revisar» y no se cambia nada.
 
+**Antes de empezar:** son datos personales de los alumnos, y aquí los nombres hacen falta. Marisa pide permiso a la
+academia antes de usarlos con Claude. Si le dicen que no, elige otra tarea.
+
 **Cómo sabré que está bien:**
 - [ ] Filas antes + altas = filas después.
 - [ ] Cada correo de la carpeta aparece en «Cambios de la semana» o en «Revisar».
