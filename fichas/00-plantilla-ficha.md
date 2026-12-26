@@ -16,5 +16,5 @@
 **¿Se va a repetir?** Sí / No → si es que sí, al terminar se guarda como skill o como botón.
 
 ---
-Cómo se usa: pídele a Claude, en **modo plan**, «lee esta ficha, pregúntame lo que no esté claro y propón un plan».
+Cómo se usa: pídele a Claude, en modo **Planificación**, «lee esta ficha, pregúntame lo que no esté claro y propón un plan».
 Cuando lo apruebes, que lo haga; al final, «revisa el resultado con las comprobaciones de la ficha».

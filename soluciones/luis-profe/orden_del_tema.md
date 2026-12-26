@@ -7,4 +7,4 @@
 5. Salud aparato digestivo.pdf (apartado 4)
 6. Actividades T3.docx (al final)
 
-El orden alfabético de los archivos NO sirve: la pista es el «Apartado n» de la cabecera de cada uno.
+El orden alfabético de los archivos NO sirve: la pista es el «Apartado n» de la cabecera. Las actividades no lo llevan: van al final.
