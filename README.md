@@ -13,7 +13,6 @@ para instalar.
 | Windows 11 (o un Mac reciente) | La app de escritorio de Claude con la pestaña Code |
 | [App de escritorio de Claude](https://claude.com/download) | Donde se hace todo el curso |
 | [Python](https://www.python.org/downloads/) | Claude lo usa por debajo para leer PDF, Excel y fotos (tú no escribes código) |
-| [Git para Windows](https://git-scm.com/download/win) | Algunas sesiones lo piden, y sirve de copia de seguridad |
 | [LibreOffice](https://www.libreoffice.org/download/download/) (gratis) | Abrir y revisar hojas de cálculo, documentos y presentaciones. Si tienes Microsoft Office, también vale |
 
 No hace falta saber programar, ni usar la terminal, ni VS Code.
